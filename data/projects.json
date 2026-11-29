@@ -9,12 +9,12 @@
     "url": "https://github.com/AtharvBagade/changesRequested"
   },
   {
-    "status": "upcoming",
+    "status": "built",
     "tag": "Go",
     "icon": "code",
-    "title": "Job queue from scratch",
-    "body": "A job queue with a worker pool, built from first principles to learn Go concurrency.",
-    "stack": ["Go", "concurrency"],
+    "title": "jobqueue",
+    "body": "A concurrent background job processor in Go, served over HTTP and built on the standard library alone. A bounded worker pool with backpressure, retries with exponential backoff, per-attempt timeouts and panic isolation, tested under the race detector.",
+    "stack": ["Go", "concurrency", "net/http"],
     "url": "https://github.com/AtharvBagade/jobqueue"
   },
   {
