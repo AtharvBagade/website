@@ -181,7 +181,8 @@ function setupProjects(projects) {
   const list = document.getElementById('project-list');
   document.getElementById('project-total').textContent = `${projects.length} projects`;
   const buttons = setupTabs('projects', 'built', (status) => {
-    list.replaceChildren(...projects.filter((p) => p.status === status).map(projectCard));
+    const shown = projects.filter((p) => p.status === status);
+    list.replaceChildren(...(shown.length ? shown.map(projectCard) : [el('p', { className: 'muted', text: 'Nothing here yet.' })]));
     setRevealOrder(list, 2);
   });
   for (const button of buttons) {
