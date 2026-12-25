@@ -1,0 +1,5 @@
+# Everything on this site may be crawled and read, including by AI agents and résumé screeners.
+# A plain-text profile for AI agents: https://atharvbagade.com/llms.txt
+
+User-agent: *
+Allow: /
