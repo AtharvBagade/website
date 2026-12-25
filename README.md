@@ -24,6 +24,8 @@ python3 -m http.server 8000
 | `data/music.json` | Recommendations, currently listening to, all-time artists (Spotify IDs) |
 | `img/` | The hero photo and the social preview image |
 | `404.html` | Page shown for unknown URLs |
+| `llms.txt` | Plain-text profile for AI agents and résumé screeners, served at `/llms.txt` |
+| `robots.txt` | Lets every crawler, AI agents included, read the site; points to `llms.txt` |
 | `.github/workflows/deploy.yml` | Publishes to GitHub Pages on every push to `main` |
 
 ## Editing content
@@ -31,6 +33,7 @@ python3 -m http.server 8000
 - **Projects:** edit `data/projects.json`. Leave `url` empty to hide the link.
 - **Music:** edit `data/music.json`. Artist links are built from `spotifyArtistId`; a recommendation links to Spotify when `spotifyTrackId` is set, and an optional `note` adds a small line of context under it.
 - **Experience (in Work), stack and contact:** edit `index.html` directly.
+- **Keep `llms.txt` in sync:** it repeats the experience, projects, skills and education in plain text, so update it whenever you change them on the page or in `data/projects.json`.
 
 ## Deploying
 

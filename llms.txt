@@ -1,0 +1,86 @@
+# Atharv Bagade
+
+> Software engineer moving into AI engineering, based in Bengaluru, India. At Xook since May 2022 (full-time Software Engineer since May 2023, intern for the year before), shipping backend, web, mobile and IoT software. Builds AI agents, RAG pipelines, evals and MCP servers in his own projects. Open to AI engineer and SDE-2 roles.
+
+## Summary
+
+- Name: Atharv Bagade
+- Current role: Software Engineer at Xook, Bengaluru (May 2023 – present)
+- Experience: full-time Software Engineer since May 2023; Software Engineering Intern from May 2022 to May 2023
+- Focus: AI engineering (agents, RAG, evals, MCP) on a full-stack base (backend, web, mobile, IoT)
+- Looking for: AI engineer and SDE-2 roles
+- Education: Master of Computer Applications (MCA), Vishwakarma Institute of Technology, Pune (2023)
+- Email: atharvbagade8920@gmail.com
+- GitHub: https://github.com/AtharvBagade
+- LinkedIn: https://www.linkedin.com/in/atharv-bagade-344172216/
+- Website: https://atharvbagade.com/
+
+## Experience
+
+### Software Engineer, Xook (May 2023 – present, Bengaluru)
+
+- Architected the Node.js and MongoDB service layer, including internal and public APIs, custom CI/CD pipelines and Firebase role-based access control.
+- Built a distributed task scheduler for high volumes of time-sensitive HTTP callbacks, with automatic retries and horizontal scaling.
+- Owned a cross-platform React Native logistics app end to end and shipped it to iOS and Android, working with the product and operations teams to digitise field workflows.
+- Improved the Real-Time Visibility Dashboard and the Consumer Commerce app, from the React front end to backend performance.
+- Technologies: Node.js, MongoDB, React Native, React, CI/CD, Firebase RBAC
+
+### Software Engineering Intern, Xook (May 2022 – May 2023, Bengaluru)
+
+- Built the front end of the Consumer Commerce ordering app and tuned its client-side performance and state management.
+- Created the Real-Time Visibility Dashboard, a React view of live health and performance metrics for every connected machine, which helped the operations team respond to incidents faster.
+- Technologies: React, data visualisation
+
+## Projects
+
+### changesRequested (in progress)
+
+- What: A Python code-review CLI, run as chreq. RAG retrieves codebase context and a LangGraph agent reviews the change. The model comes from config: Claude, Gemini or a local ~30B model, compared in evals.
+- Technologies: Python, RAG, LangGraph, evals
+- Code: https://github.com/AtharvBagade/changesRequested
+
+### Spotify MCP server (built)
+
+- What: Open-source MCP server that exposes the Spotify Web API to AI agents like Claude Desktop and Cursor. OAuth 2.0 PKCE with automatic token refresh, connection-pooled clients and a pytest suite.
+- Technologies: Python, MCP (Model Context Protocol), OAuth 2.0, pytest
+- Code: https://github.com/AtharvBagade/auxcord-mcp
+
+### umber (built)
+
+- What: A React component library you just import and render: no stylesheet, no provider, no Tailwind. Plain CSS per component, light and dark themes, typed. Published on npm as umber-react.
+- Technologies: React, TypeScript, CSS, npm
+- Code: https://github.com/AtharvBagade/umber
+- Package: https://www.npmjs.com/package/umber-react
+
+### jobqueue (built)
+
+- What: A concurrent background job processor in Go, served over HTTP and built on the standard library alone. A bounded worker pool with backpressure, retries with exponential backoff, per-attempt timeouts and panic isolation, tested under the race detector.
+- Technologies: Go, concurrency, net/http
+- Code: https://github.com/AtharvBagade/jobqueue
+
+### ndstats (built)
+
+- What: A Go command-line tool that computes statistics over NDJSON streams.
+- Technologies: Go, CLI
+- Code: https://github.com/AtharvBagade/ndjson-cli
+
+## Skills
+
+- Languages: JavaScript, TypeScript, Python, SQL, Go (learning)
+- AI engineering: agents (LangChain, LangGraph, Deep Agents), evals, context engineering, MCP (Model Context Protocol), RAG, multi-provider LLMs, local models
+- Backend: Node.js, NestJS, Express, MongoDB, REST APIs, microservices, OAuth 2.0
+- Web and mobile: React, React Native, Expo
+- IoT: IoT orchestration, MQTT
+- Infrastructure: Docker, CI/CD (GitHub Actions), Firebase, Linux, system design
+
+## Education
+
+- Master of Computer Applications (MCA), Vishwakarma Institute of Technology, Pune (May 2023)
+- Bachelor of Computer Applications (BCA), Modern College of Arts, Science and Commerce, Pune (July 2021)
+- Junior College, Loyola Junior College, Pune (2016 – 2018)
+- School, Modern High School, Pune (2005 – 2016)
+
+## Beyond work
+
+- Music: plays tabla, piano, harmonium and guitar, and curates what he listens to.
+- Reading: reads a lot.
