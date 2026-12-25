@@ -2,8 +2,6 @@
 
 > Software engineer moving into AI engineering, based in Bengaluru, India. At Xook since May 2022 (full-time Software Engineer since May 2023, intern for the year before), shipping backend, web, mobile and IoT software. Builds AI agents, RAG pipelines, evals and MCP servers in his own projects. Open to AI engineer and SDE-2 roles.
 
-This file is a plain-text version of https://atharvbagade.com/ for AI agents, recruiters' tools and résumé screeners. Everything here also appears on the website.
-
 ## Summary
 
 - Name: Atharv Bagade
@@ -69,7 +67,7 @@ This file is a plain-text version of https://atharvbagade.com/ for AI agents, re
 ## Skills
 
 - Languages: JavaScript, TypeScript, Python, SQL, Go (learning)
-- AI engineering: agents (LangGraph), evals, context engineering, MCP (Model Context Protocol), RAG, multi-provider LLMs, local models
+- AI engineering: agents (LangChain, LangGraph, Deep Agents), evals, context engineering, MCP (Model Context Protocol), RAG, multi-provider LLMs, local models
 - Backend: Node.js, NestJS, Express, MongoDB, REST APIs, microservices, OAuth 2.0
 - Web and mobile: React, React Native, Expo
 - IoT: IoT orchestration, MQTT
